@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #222;
+}
+
+/* Specialists */
+
+.specialists {
+    width: 80%;
+    max-width: 1100px;
+    margin: 55px auto 65px;
+}
+
+.specialists h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.card {
+    flex: 1;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 17px 13px;
+    min-width: 0;
+    transition: 0.3s;
+}
+
+.card .icon {
+    width: 43px;
+    height: 43px;
+    background: #e9f5fa;
+    color: #2675b8;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+
+.card h3 {
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.card p {
+    font-size: 10px;
+    line-height: 1.6;
+    color: #666;
+}
+
+.card.active {
+    background: #0864d5;
+    border-color: #0864d5;
+    color: white;
+}
+
+.card.active .icon {
+    background: #e5f4fa;
+    color: #2675b8;
+}
+
+.card.active p {
+    color: #e4efff;
+}
+
+/* Why Choose Us */
+
+.choose-us {
+    width: 80%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+}
+
+.image {
+    flex: 1;
+}
+
+.image img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.content {
+    flex: 1.5;
+}
+
+.content h2 {
+    font-size: 25px;
+    margin-bottom: 17px;
+}
+
+.content ul {
+    list-style: none;
+}
+
+.content ul li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+    color: #666;
+    margin-bottom: 9px;
+}
+
+.content ul li i {
+    color: #3985b9;
+    font-size: 12px;
+}
+
+.content a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #2675b8;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.content a i {
+    margin-left: 4px;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+
+    .specialists,
+    .choose-us {
+        width: 90%;
+    }
+
+    .cards {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        flex: 1 1 40%;
+    }
+
+    .choose-us {
+        gap: 25px;
+    }
+
+    .content h2 {
+        font-size: 22px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .specialists {
+        margin-top: 30px;
+    }
+
+    .specialists h2 {
+        font-size: 22px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+        padding: 18px;
+    }
+
+    .card p {
+        font-size: 12px;
+    }
+
+    .choose-us {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 25px;
+        margin-bottom: 35px;
+    }
+
+    .image img {
+        height: 230px;
+    }
+
+    .content h2 {
+        font-size: 23px;
+    }
+
+    .content ul li {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+}
+
+/* Small Mobile */
+
+@media (max-width: 350px) {
+
+    .specialists,
+    .choose-us {
+        width: 92%;
+    }
+
+    .image img {
+        height: 190px;
+    }
+
+}
